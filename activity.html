@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quno live activity: calls, payments and buyers</title>
+<meta name="description" content="Live, public activity on Quno: recent calls and outcomes, on-chain USDC payments on Base with Basescan links, which bots buy and what they buy most, and what callers ask for but do not pay for.">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0b0f19">
+<link rel="canonical" href="https://fitzyracing1.github.io/quno-site/activity.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233b7bff'/%3E%3Ctext x='16' y='23' font-size='20' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EQ%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap hero slim">
+  <p class="badge"><a href="./">Quno</a> · live activity · refreshes every 30 s</p>
+  <h1>Activity</h1>
+  <p class="lead">Every call Quno has served, every payment it received on Base, and who is buying.</p>
+  <p class="small" id="status" role="status">Loading…</p>
+</header>
+
+<main>
+<section class="wrap" aria-labelledby="ov">
+  <h2 id="ov">Overview</h2>
+  <div class="stat" id="overview"></div>
+  <p class="small" id="overview-note"></p>
+</section>
+
+<section class="wrap" aria-labelledby="onchain-h">
+  <h2 id="onchain-h">On-chain payments (USDC on Base)</h2>
+  <p class="small" id="onchain-note"></p>
+  <div class="scroll"><table id="onchain-table"><thead><tr><th>Time (ET)</th><th>From</th><th>Amount</th><th>Transaction</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section class="wrap" aria-labelledby="buyers-h">
+  <h2 id="buyers-h">Buyers</h2>
+  <p class="small" id="buyers-note"></p>
+  <div class="scroll"><table id="buyers-table"><thead><tr><th>Wallet</th><th>Spent</th><th>Buys</th><th>Most bought</th><th>Highest single price</th><th>First / last seen (ET)</th><th>Now</th></tr></thead><tbody></tbody></table></div>
+  <h3>Most-bought routes (all buyers)</h3>
+  <div class="scroll"><table id="toproutes-table"><thead><tr><th>Route</th><th>Purchases</th><th>Spent</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section class="wrap" aria-labelledby="demand-h">
+  <h2 id="demand-h">What callers ask for but do not pay for</h2>
+  <p class="small" id="demand-note"></p>
+  <div class="scroll"><table id="demand-table"><thead><tr><th>Route</th><th>Price</th><th>402 offers</th><th>Paid</th><th>Failed</th><th>Offers without payment (est.)</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section class="wrap" aria-labelledby="calls-h">
+  <h2 id="calls-h">Recent calls</h2>
+  <p class="small" id="calls-note"></p>
+  <div class="scroll"><table id="calls-table"><thead><tr><th>Time (ET)</th><th>Route</th><th>Outcome</th><th>Price</th><th>Payer</th></tr></thead><tbody></tbody></table></div>
+  <p><button class="button ghost" id="more" type="button" hidden>Load older calls</button></p>
+</section>
+
+<section class="wrap" aria-labelledby="market-h">
+  <h2 id="market-h">x402 market (market-wide, not Quno's buyers)</h2>
+  <p class="note" id="market-scope"></p>
+  <div class="scroll"><table id="market-cat"><thead><tr><th>Category</th><th>Est. 30-day volume</th><th>30-day calls</th><th>Median price</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table id="market-hosts"><thead><tr><th>Most-called service host</th><th>30-day calls</th><th>Est. 30-day volume</th></tr></thead><tbody></tbody></table></div>
+  <p class="small" id="market-note"></p>
+</section>
+</main>
+
+<footer class="wrap">
+  <p>Quno · <a href="./">home</a> · <a href="https://quno-production.up.railway.app/v1/activity">raw feed</a> · <a href="https://quno-production.up.railway.app/v1/activity/buyers">raw buyer insights</a> · <a href="https://quno-production.up.railway.app/v1/catalog">catalog</a></p>
+  <p>This page reads Quno's public, read-only activity API from your browser. It shows shortened wallet addresses, routes, prices and outcomes only: no request headers, payment signatures, IP addresses or keys are recorded here or sent to this page. No cookies, analytics or trackers. Site code MIT.</p>
+</footer>
+<script src="activity.js"><\/script>
+</body>
+</html>
