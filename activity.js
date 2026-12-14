@@ -74,6 +74,7 @@
     $("overview-note").textContent = "On-chain status: " + (o.status || "?") +
       (s.approx_days ? ", scanned about the last " + s.approx_days + " days" : "") +
       (o.updated_at ? ", updated " + when(o.updated_at) + " ET" : "") +
+      (s.history_limited ? " (free public Base nodes only keep about a month of history; older payments are on Basescan)" : "") +
       ". The call log lives on the server and resets whenever Quno redeploys; on-chain payments do not.";
 
     var rows = (o.transfers || []).map(function (x) {
