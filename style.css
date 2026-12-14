@@ -30,3 +30,16 @@ ol li{margin:6px 0}
 .note{border-left:3px solid var(--blue);padding:10px 14px;background:var(--panel);border-radius:0 10px 10px 0;color:var(--muted)}
 footer{padding:36px 20px 60px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:30px}
 @media (max-width:640px){th:nth-child(2),td:nth-child(2){display:none}}
+
+/* activity page */
+.hero.slim{padding:48px 20px 16px}
+h3{font-size:19px;margin:22px 0 10px}
+.scroll{overflow-x:auto;margin:0 0 16px}
+.scroll table{min-width:560px}
+td.empty{color:var(--muted);text-align:center}
+.pill{display:inline-block;border-radius:999px;padding:1px 10px;font-size:13px;border:1px solid var(--line);color:var(--muted)}
+.pill.ok{color:var(--green);border-color:var(--green)}
+.pill.bad{color:#ff8a80;border-color:#ff8a80}
+.badge a{color:inherit}
+#overview-note,#onchain-note,#buyers-note,#demand-note,#calls-note,#market-note{margin:6px 0 12px}
+@media (max-width:640px){.scroll th:nth-child(2),.scroll td:nth-child(2){display:table-cell}}
